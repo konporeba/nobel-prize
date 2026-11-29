@@ -91,8 +91,3 @@ To view the results without running any code, open **`Nobel Prize Winners.pdf`**
 - Multi-level aggregation with pandas `groupby`
 - Data visualization and storytelling with seaborn and matplotlib
 - Turning open-ended questions into precise, reproducible answers
-
-## 👤 Author
-
-**Konrad Poręba**: Factory Digitalization & Automation Leader · BI & Data Analytics
-🔗 [GitHub](https://github.com/konporeba)
