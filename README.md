@@ -68,7 +68,6 @@ Records by category: Medicine 227 · Physics 225 · Chemistry 194 · Peace 141 �
 nobel-prize/
 ├── nobel_prize.ipynb         # Full analysis notebook (code, charts, answers)
 ├── nobel.csv                 # Nobel laureates dataset (1901–2023)
-├── Nobel Prize Winners.pdf   # Exported report of the analysis
 ├── Nobel_Prize.png           # Project header image
 └── README.md
 ```
@@ -82,7 +81,7 @@ pip install pandas numpy matplotlib seaborn jupyter
 jupyter notebook nobel_prize.ipynb
 ```
 
-To view the results without running any code, open **`Nobel Prize Winners.pdf`**.
+To view the results without running any code, open [`nobel_prize.ipynb`](nobel_prize.ipynb) on GitHub. The charts and answers are saved in the notebook.
 
 ## 💡 Skills Demonstrated
 
